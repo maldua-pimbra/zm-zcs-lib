@@ -175,6 +175,9 @@
     <dependency org="io.openio.sds" name="openio-api" rev="2.0.3"/>
     <dependency org="com.google.code.gson" name="gson" rev="2.8.2"/>
     <dependency org="org.apache.james" name="apache-mime4j-core" rev="0.8.7"/>
+    <dependency org="org.apache.httpcomponents.client5" name="httpclient5" rev="5.4.4"/>
+    <dependency org="org.apache.httpcomponents.core5" name="httpcore5" rev="5.3.4"/>
+    <dependency org="org.htmlunit" name="neko-htmlunit" rev="4.11.0"/>
     <exclude org="com.noelios.restlet" module="com.noelios.restlet"/>
     <exclude org="javax.sql" module="jdbc-stdext"/>
     <exclude org="javax.transaction" module="jta"/>
